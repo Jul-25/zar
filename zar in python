@@ -1,0 +1,8 @@
+import random
+a = random.randrange(1,6)
+b = random.randrange(1,6)
+print("Dau cu zarul", a, b)
+if a + b == 11:
+        print(" n-am nevoie de servici")
+if a + b == 12:
+        print(" ca mine nu se mai naste")
